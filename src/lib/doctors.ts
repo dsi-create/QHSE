@@ -23,12 +23,17 @@ export const doctors: Doctor[] = [
   { id: 'doc-18', name: 'NGUIA NGUIA Camille', specialty: 'Médecine Générale', status: 'Garde', created_at: new Date() },
   { id: 'doc-19', name: 'ONGOUTA MAFIA Grâce Chérille', specialty: 'Médecine Générale', status: 'Garde', created_at: new Date() },
   { id: 'doc-20', name: 'PAMO LATELA Ornella Maeva', specialty: 'Médecine Générale', status: 'Garde', created_at: new Date() },
+  { id: 'doc-64', name: 'Dr Sarah', specialty: 'Médecine Générale', status: 'Résident', created_at: new Date() },
+  { id: 'doc-65', name: 'Dr Jérémie', specialty: 'Médecine Générale', status: 'Résident', created_at: new Date() },
+  { id: 'doc-66', name: 'Dr Princesse', specialty: 'Médecine Générale', status: 'Résident', created_at: new Date() },
+  { id: 'doc-67', name: 'Dr NGUIA-NGUIA JULIE', specialty: 'Médecine Générale', status: 'Résident', created_at: new Date() },
   // PÉDIATRES
   { id: 'doc-21', name: 'RAMAROJAONA Serge', specialty: 'Pédiatre', status: 'Résident', created_at: new Date() },
   { id: 'doc-22', name: 'MOUSSA Ousmane', specialty: 'Pédiatre', status: 'Résident', created_at: new Date() },
   { id: 'doc-23', name: 'ALOLI Nathalie Pauline', specialty: 'Pédiatre', status: 'Résident', created_at: new Date() },
   { id: 'doc-24', name: 'LOUMOUAMOU Yéni', specialty: 'Pédiatre', status: 'Résident', created_at: new Date() },
   { id: 'doc-25', name: 'NGOGHE Valérie', specialty: 'Pédiatre', status: 'Résident', created_at: new Date() },
+  { id: 'doc-68', name: 'Dr BUSSUGHU Itu', specialty: 'Pédiatre', status: 'Résident', created_at: new Date() },
   // ANESTHÉSISTES-RÉANIMATEURS
   { id: 'doc-26', name: 'AKEWA Maruis', specialty: 'Anesthésiste-Réanimateur', status: 'Résident', created_at: new Date() },
   { id: 'doc-27', name: 'SANMA Farid', specialty: 'Anesthésiste-Réanimateur', status: 'Résident', created_at: new Date() },

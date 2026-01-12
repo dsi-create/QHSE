@@ -24,7 +24,11 @@ INSERT INTO doctors (id, name, specialty, status) VALUES
 (UUID(), 'NGUIAKAM Princesse', 'Médecine Générale', 'disponible'),
 (UUID(), 'NGUIA NGUIA Camille', 'Médecine Générale', 'disponible'),
 (UUID(), 'ONGOUTA MAFIA Grâce Chérille', 'Médecine Générale', 'disponible'),
-(UUID(), 'PAMO LATELA Ornella Maeva', 'Médecine Générale', 'disponible')
+(UUID(), 'PAMO LATELA Ornella Maeva', 'Médecine Générale', 'disponible'),
+(UUID(), 'Dr Sarah', 'Médecine Générale', 'disponible'),
+(UUID(), 'Dr Jérémie', 'Médecine Générale', 'disponible'),
+(UUID(), 'Dr Princesse', 'Médecine Générale', 'disponible'),
+(UUID(), 'Dr NGUIA-NGUIA JULIE', 'Médecine Générale', 'disponible')
 ON DUPLICATE KEY UPDATE specialty='Médecine Générale';
 
 -- PÉDIATRES
@@ -33,7 +37,8 @@ INSERT INTO doctors (id, name, specialty, status) VALUES
 (UUID(), 'MOUSSA Ousmane', 'Pédiatre', 'disponible'),
 (UUID(), 'ALOLI Nathalie Pauline', 'Pédiatre', 'disponible'),
 (UUID(), 'LOUMOUAMOU Yéni', 'Pédiatre', 'disponible'),
-(UUID(), 'NGOGHE Valérie', 'Pédiatre', 'disponible')
+(UUID(), 'NGOGHE Valérie', 'Pédiatre', 'disponible'),
+(UUID(), 'Dr BUSSUGHU Itu', 'Pédiatre', 'disponible')
 ON DUPLICATE KEY UPDATE name=name;
 
 -- ANESTHÉSISTES-RÉANIMATEURS
